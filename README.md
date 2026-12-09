@@ -16,17 +16,20 @@
   <div>
     <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg">&nbsp;&nbsp;
     <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg">&nbsp;&nbsp;
-    <img width="65" src="https://raw.githubusercontent.com/felip3fl/felip3fl/2dba4019b45f148d24abe169e651a62b05285182/Material/Icon/angular-icon-seeklogo.svg">&nbsp;&nbsp;
     <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">&nbsp;&nbsp;
     <img width="65" src="https://raw.githubusercontent.com/felip3fl/felip3fl/1a6a66b6a143aab342cf2df18f56d8c1c7e6c8fb/Material/Icon/visual-studio.svg">&nbsp;&nbsp;
     <img width="65" src="https://raw.githubusercontent.com/felip3fl/felip3fl/1a6a66b6a143aab342cf2df18f56d8c1c7e6c8fb/Material/Icon/vscode.svg">&nbsp;&nbsp;
-    <br>
     <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg">&nbsp;&nbsp;
     <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg">&nbsp;&nbsp;
     <img width="65" src="https://user-images.githubusercontent.com/20684484/221180847-4c5efc03-adbd-4ec6-8764-903d68ac50b4.png">&nbsp;&nbsp;
-    <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg">&nbsp;&nbsp;
     <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-plain-wordmark.svg">&nbsp;&nbsp;
     <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blazor/blazor-original.svg">&nbsp;&nbsp;
+    <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">&nbsp;&nbsp;
+    <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">&nbsp;&nbsp;
+    <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">&nbsp;&nbsp;
+    <img width="65" src="https://raw.githubusercontent.com/felip3fl/felip3fl/2dba4019b45f148d24abe169e651a62b05285182/Material/Icon/angular-icon-seeklogo.svg">&nbsp;&nbsp;
+    <img width="65" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg">&nbsp;&nbsp;
+      <img width="65" src="https://user-images.githubusercontent.com/20684484/211395907-114a8ead-0352-4896-9d66-5f3c6f2da1c2.png">
   </div>
 </div>
 
